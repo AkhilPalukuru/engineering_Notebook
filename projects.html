@@ -1,164 +1,513 @@
+
 <!DOCTYPE html>
+
 <html lang="en">
+
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Projects | Developer Portfolio</title>
-  <link rel="stylesheet" href="css/styles.css">
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Projects | Developer Portfolio</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+
 </head>
+
 <body class="dark-theme">
 
-  <!-- Scroll Progress Bar -->
-  <div class="scroll-progress" id="scrollProgress"></div>
 
-  <!-- Navigation Bar -->
-  <nav class="navbar">
-    <div class="nav-container">
-      <a href="index.html" class="nav-logo">Akhil<span>.</span></a>
-      <ul>
-        <li><a href="index.html">Home</a></li>
-        <li><a href="journal.html">Weekly Journal</a></li>
-        <li><a href="ai-log.html">AI Engineering Log</a></li>
-        <li><a href="projects.html" class="active">Projects</a></li>
-        <li><a href="skills.html">Skills</a></li>
-        <li><a href="about.html">About Me</a></li>
-      </ul>
-    </div>
-  </nav>
+<!-- Scroll Progress Bar -->
 
-  <!-- Hero Section -->
-  <header class="hero-section">
-    <span class="section-label">Selected Work</span>
-    <h1 class="hero-name">My Projects</h1>
-    <p class="hero-subtitle">Filter by technology or click on a project card for detailed information.</p>
-  </header>
+    <div class="scroll-progress" id="scrollProgress"></div>
 
-  <!-- Marquee Banner -->
-  <div class="marquee-container">
-    <div class="marquee-content">
-      <div class="marquee-track">
-        <span>JavaScript &bull;</span>
-        <span>Java &bull;</span>
-        <span>Web Development &bull;</span>
-        <span>REST APIs &bull;</span>
-        <span>OOP &bull;</span>
-        <span>HTML5 / CSS3 &bull;</span>
-      </div>
-      <div class="marquee-track" aria-hidden="true">
-        <span>JavaScript &bull;</span>
-        <span>Java &bull;</span>
-        <span>Web Development &bull;</span>
-        <span>REST APIs &bull;</span>
-        <span>OOP &bull;</span>
-        <span>HTML5 / CSS3 &bull;</span>
-      </div>
-    </div>
-  </div>
 
-  <main class="container">
-    <!-- Filter Buttons Section -->
-    <section class="bento-section">
-      <div class="filter-buttons" style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 30px;">
-        <button class="filter-btn btn active" data-filter="all">All</button>
-        <button class="filter-btn btn" data-filter="javascript">JavaScript</button>
-        <button class="filter-btn btn" data-filter="java">Java</button>
-        <button class="filter-btn btn" data-filter="web">Web</button>
-        <button class="filter-btn btn" data-filter="other">Other</button>
-      </div>
+<!-- Navigation Bar -->
 
-      <!-- Projects Grid (Bento Architecture) -->
-      <div class="projects-grid bento-grid">
-        
-        <!-- Project 1 -->
-        <article class="project-card bento-card bento-wide" data-category="javascript web">
-          <div class="card-content">
-            <h3>FRC Robotics</h3>
-            <p class="project-desc">A browser-based task management web app with local storage persistence.</p>
-            <div class="tech-tags" style="margin-top: 12px; margin-bottom: 16px;">
-              <span class="tag">JavaScript</span>
-              <span class="tag">HTML5</span>
-              <span class="tag">CSS3</span>
+    <nav class="navbar">
+
+        <div class="nav-container">
+
+            <a href="index.html" class="nav-logo">Akhil<span>.</span></a>
+
+            <ul>
+
+                <li><a href="index.html">Home</a></li>
+
+                <li><a href="journal.html">Weekly Journal</a></li>
+
+                <li><a href="ai-log.html">AI Engineering Log</a></li>
+
+                <li><a href="projects.html" class="active">Projects</a></li>
+
+                <li><a href="skills.html">Skills</a></li>
+
+                <li><a href="about.html">About Me</a></li>
+
+            </ul>
+
+        </div>
+
+    </nav>
+
+
+<!-- Hero Section -->
+
+    <header class="hero-section">
+
+        <span class="section-label">Selected Work</span>
+
+        <h1 class="hero-name">My Projects</h1>
+
+        <p class="hero-subtitle">
+
+            Filter by technology or click on a project card for detailed information.
+
+        </p>
+
+    </header>
+
+
+<!-- Marquee Banner -->
+
+    <div class="marquee-container">
+
+        <div class="marquee-content">
+
+            <div class="marquee-track">
+
+                <span>JavaScript &bull;</span>
+
+                <span>Java &bull;</span>
+
+                <span>Web Development &bull;</span>
+
+                <span>REST APIs &bull;</span>
+
+                <span>OOP &bull;</span>
+
+                <span>HTML5 / CSS3 &bull;</span>
+
+                <span>Google Maps API &bull;</span>
+
+                <span>CSforGood &bull;</span>
+
             </div>
-            <button class="btn btn-secondary open-modal-btn" 
-                    data-title="FRC Robotics"
-                    data-desc="A dynamic application designed to manage daily tasks, complete with drag-and-drop capability and custom category filtering."
-                    data-learned="Learned state management using browser localStorage, event delegation, and accessible DOM manipulation."
-                    data-github="https://github.com/FRC5010/FRC5010Example">
-              Learn More
-            </button>
-          </div>
-        </article>
 
-        <!-- Project 2 -->
-        <article class="project-card bento-card" data-category="java other">
-          <div class="card-content">
-            <h3>Website Development Final Project First Semester</h3>
-            <p class="project-desc">A Java console and object-oriented application to handle student database records.</p>
-            <div class="tech-tags" style="margin-top: 12px; margin-bottom: 16px;">
-              <span class="tag">Java</span>
-              <span class="tag">OOP</span>
+
+            <div class="marquee-track" aria-hidden="true">
+
+                <span>JavaScript &bull;</span>
+
+                <span>Java &bull;</span>
+
+                <span>Web Development &bull;</span>
+
+                <span>REST APIs &bull;</span>
+
+                <span>OOP &bull;</span>
+
+                <span>HTML5 / CSS3 &bull;</span>
+
+                <span>Google Maps API &bull;</span>
+
+                <span>CSforGood &bull;</span>
+
             </div>
-            <button class="btn btn-secondary open-modal-btn" 
-                    data-title="Website Development Final Project First Semester"
-                    data-desc="Command-line application that allows administrators to add, update, search, and delete student data."
-                    data-learned="Deepened understanding of Java Collections, Object-Oriented Design Principles (OOP), and file I/O handling."
-                    data-github="https://github.com/AkhilPalukuru/Final-Project-Sem-1">
-              Learn More
-            </button>
-          </div>
-        </article>
 
-        <!-- Project 3 -->
-        <article class="project-card bento-card" data-category="javascript web">
-          <div class="card-content">
-            <h3>Project 2</h3>
-            <p class="project-desc">Real-time weather application fetching data via public REST APIs.</p>
-            <div class="tech-tags" style="margin-top: 12px; margin-bottom: 16px;">
-              <span class="tag">JavaScript</span>
-              <span class="tag">REST API</span>
-              <span class="tag">Web</span>
+        </div>
+
+    </div>
+
+
+    <main class="container">
+
+<!-- Filter Buttons Section -->
+
+        <section class="bento-section">
+
+            <div class="filter-buttons" style="display: flex; gap: 10px; flex-wrap: wrap; margin-bottom: 30px;">
+
+                <button class="filter-btn btn active" data-filter="all">All</button>
+
+                <button class="filter-btn btn" data-filter="javascript">JavaScript</button>
+
+                <button class="filter-btn btn" data-filter="java">Java</button>
+
+                <button class="filter-btn btn" data-filter="web">Web</button>
+
+                <button class="filter-btn btn" data-filter="other">Other</button>
+
             </div>
-            <button class="btn btn-secondary open-modal-btn" 
-                    data-title="Project 2"
-                    data-desc="Fetches global weather forecasts using asynchronous JavaScript requests to OpenWeatherMap API."
-                    data-learned="Mastered JavaScript Fetch API, Async/Await asynchronous handling, and JSON parsing."
-                    data-github="https://github.com/AkhilPalukuru/Project2">
-              Learn More
+
+
+<!-- Projects Grid -->
+
+            <div class="projects-grid bento-grid">
+
+
+<!-- FixFishers -->
+
+                <article class="project-card bento-card bento-wide"
+
+                         data-category="javascript web other">
+
+                    <div class="card-content">
+
+                        <span class="section-label">CSforGood Project</span>
+
+                        <h3>FixFishers</h3>
+
+
+                        <p class="project-desc">
+
+                            FixFishers is a community reporting website that helps residents
+
+                            bring awareness to potholes, fallen trees, and broken streetlights.
+
+                            Users can view issues on a map, upload photos, and submit reports
+
+                            to help make Fishers a better place.
+
+                        </p>
+
+
+                        <div class="tech-tags" style="margin-top: 12px; margin-bottom: 16px;">
+
+                            <span class="tag">HTML</span>
+
+                            <span class="tag">CSS</span>
+
+                            <span class="tag">JavaScript</span>
+
+                            <span class="tag">Google Maps API</span>
+
+                            <span class="tag">CSforGood</span>
+
+                        </div>
+
+
+                        <button
+
+                            class="btn btn-secondary open-modal-btn"
+
+                            type="button"
+
+                            data-title="FixFishers"
+
+                            data-desc="FixFishers is a community reporting website that helps residents bring awareness to potholes, fallen trees, and broken streetlights. Users can view issues on a map, upload photos, and submit reports to help make Fishers a better place."
+
+                            data-learned="I learned how to connect website features, work with map data, debug issues, and test a project with real users in mind."
+
+                            data-role="I worked on planning and developing the website, coding its features, integrating the map, and debugging the reporting process. I worked alongside James on coding and website development, while Akshaya helped test the app and identify improvements."
+
+                            data-timeline="September 16 – November 3, 2026"
+
+                            data-technologies="HTML, CSS, JavaScript, Google Maps API, Web Development, CSforGood"
+
+                            data-images="images/fixfishers-home.png,images/fixfishers-map.png,images/fixfishers-report.png"
+
+                            data-github="YOUR_FIXFISHERS_GITHUB_URL">
+
+                            Learn More
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+<!-- Project 1 -->
+
+                <article class="project-card bento-card bento-wide"
+
+                         data-category="javascript web">
+
+                    <div class="card-content">
+
+                        <h3>FRC Robotics</h3>
+
+                        <p class="project-desc">
+
+                            A browser-based task management web app with local storage persistence.
+
+                        </p>
+
+
+                        <div class="tech-tags" style="margin-top: 12px; margin-bottom: 16px;">
+
+                            <span class="tag">JavaScript</span>
+
+                            <span class="tag">HTML5</span>
+
+                            <span class="tag">CSS3</span>
+
+                        </div>
+
+
+                        <button
+
+                            class="btn btn-secondary open-modal-btn"
+
+                            type="button"
+
+                            data-title="FRC Robotics"
+
+                            data-desc="A dynamic application designed to manage daily tasks, complete with drag-and-drop capability and custom category filtering."
+
+                            data-learned="Learned state management using browser localStorage, event delegation, and accessible DOM manipulation."
+
+                            data-github="https://github.com/FRC5010/FRC5010Example">
+
+                            Learn More
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+<!-- Project 2 -->
+
+                <article class="project-card bento-card"
+
+                         data-category="java other">
+
+                    <div class="card-content">
+
+                        <h3>Website Development Final Project First Semester</h3>
+
+                        <p class="project-desc">
+
+                            A Java console and object-oriented application to handle student database records.
+
+                        </p>
+
+
+                        <div class="tech-tags" style="margin-top: 12px; margin-bottom: 16px;">
+
+                            <span class="tag">Java</span>
+
+                            <span class="tag">OOP</span>
+
+                        </div>
+
+
+                        <button
+
+                            class="btn btn-secondary open-modal-btn"
+
+                            type="button"
+
+                            data-title="Website Development Final Project First Semester"
+
+                            data-desc="Command-line application that allows administrators to add, update, search, and delete student data."
+
+                            data-learned="Deepened understanding of Java Collections, Object-Oriented Design Principles (OOP), and file I/O handling."
+
+                            data-github="https://github.com/AkhilPalukuru/Final-Project-Sem-1">
+
+                            Learn More
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+<!-- Project 3 -->
+
+                <article class="project-card bento-card"
+
+                         data-category="javascript web">
+
+                    <div class="card-content">
+
+                        <h3>Project 2</h3>
+
+                        <p class="project-desc">
+
+                            Real-time weather application fetching data via public REST APIs.
+
+                        </p>
+
+
+                        <div class="tech-tags" style="margin-top: 12px; margin-bottom: 16px;">
+
+                            <span class="tag">JavaScript</span>
+
+                            <span class="tag">REST API</span>
+
+                            <span class="tag">Web</span>
+
+                        </div>
+
+
+                        <button
+
+                            class="btn btn-secondary open-modal-btn"
+
+                            type="button"
+
+                            data-title="Project 2"
+
+                            data-desc="Fetches global weather forecasts using asynchronous JavaScript requests to OpenWeatherMap API."
+
+                            data-learned="Mastered JavaScript Fetch API, Async/Await asynchronous handling, and JSON parsing."
+
+                            data-github="https://github.com/AkhilPalukuru/Project2">
+
+                            Learn More
+
+                        </button>
+
+                    </div>
+
+                </article>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+<!-- Interactive Project Modal -->
+
+    <div id="project-modal" class="modal" aria-hidden="true"
+
+         style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; display: none; align-items: center; justify-content: center; z-index: 1000;">
+
+
+        <div class="modal-overlay" tabindex="-1" data-close
+
+             style="position: absolute; top: 0; left: 0; width: 100%; height: 100%; background: rgba(11, 15, 25, 0.8); backdrop-filter: blur(8px);">
+
+        </div>
+
+
+        <div class="modal-container bento-card" role="dialog" aria-modal="true"
+
+             style="position: relative; z-index: 1001; max-width: 700px; width: 90%; background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 30px;">
+
+
+            <button class="modal-close" data-close
+
+                    aria-label="Close project details"
+
+                    style="position: absolute; top: 15px; right: 20px; background: none; border: none; color: var(--muted); font-size: 1.8rem; cursor: pointer;">
+
+                &times;
+
             </button>
-          </div>
-        </article>
 
-      </div>
-    </section>
-  </main>
 
-  <!-- Interactive Project Modal -->
-  <div id="project-modal" class="modal" aria-hidden="true" style="position: fixed; top: 0; left: 0; width: 100vw; height: 100vh; display: none; align-items: center; justify-content: center; z-index: 1000;">
-    <div class="modal-overlay" tabindex="-1" data-close style="position: absolute; top:0; left:0; width:100%; height:100%; background: rgba(11, 15, 25, 0.8); backdrop-filter: blur(8px);"></div>
-    <div class="modal-container bento-card" role="dialog" aria-modal="true" style="position: relative; z-index: 1001; max-width: 500px; width: 90%; background: var(--card); border: 1px solid var(--border); border-radius: 20px; padding: 30px;">
-      <button class="modal-close" data-close style="position: absolute; top: 15px; right: 20px; background: none; border: none; color: var(--muted); font-size: 1.8rem; cursor: pointer;">&times;</button>
-      <h2 id="modal-title" style="margin-top: 0; margin-bottom: 10px;">Project Title</h2>
-      <p id="modal-desc" style="margin-bottom: 20px;">Project Description</p>
-      <div class="modal-section" style="margin-bottom: 20px;">
-        <h4 style="color: var(--accent); margin-bottom: 6px;">What I Learned:</h4>
-        <p id="modal-learned">Key takeaways...</p>
-      </div>
-      <div class="modal-links" style="display: flex; gap: 12px; margin-top: 10px;">
-        <a id="modal-github" href="#" target="_blank" class="btn">GitHub Code</a>
-      </div>
+            <h2 id="modal-title" style="margin-top: 0; margin-bottom: 10px;">
+
+                Project Title
+
+            </h2>
+
+
+            <p id="modal-desc" style="margin-bottom: 20px;">
+
+                Project Description
+
+            </p>
+
+
+            <div class="modal-section" style="margin-bottom: 20px;">
+
+                <h4 style="color: var(--accent); margin-bottom: 6px;">What I Learned:</h4>
+
+                <p id="modal-learned">Key takeaways...</p>
+
+            </div>
+
+
+<!-- Additional Project Details -->
+
+            <div class="project-details">
+
+                <div id="modal-role-section">
+
+                    <h3>My Role</h3>
+
+                    <p id="modal-role"></p>
+
+                </div>
+
+
+                <div id="modal-timeline-section">
+
+                    <h3>Project Timeline</h3>
+
+                    <p id="modal-timeline"></p>
+
+                </div>
+
+
+                <div id="modal-technologies-section">
+
+                    <h3>Technologies</h3>
+
+                    <div id="modal-technologies" class="project-tech"></div>
+
+                </div>
+
+
+                <div id="modal-gallery-section">
+
+                    <h3>Screenshots</h3>
+
+                    <div id="modal-gallery" class="project-gallery"></div>
+
+                </div>
+
+            </div>
+
+
+            <div class="modal-links" style="display: flex; gap: 12px; margin-top: 20px;">
+
+                <a id="modal-github" href="#" target="_blank" rel="noopener noreferrer" class="btn">
+
+                    GitHub Code
+
+                </a>
+
+            </div>
+
+        </div>
+
     </div>
-  </div>
 
-  <!-- Footer Section -->
-  <footer class="footer">
-    <div class="footer-links">
-      <a href="https://github.com" target="_blank" rel="noopener">GitHub</a>
-      <a href="https://linkedin.com" target="_blank" rel="noopener">LinkedIn</a>
-      <a href="mailto:example@email.com">Email</a>
-    </div>
-    <p class="footer-copy">&copy; 2026 Akhil Palukuru. All rights reserved.</p>
-  </footer>
 
-  <script src="js/script.js"></script>
+<!-- Footer Section -->
+
+    <footer class="footer">
+
+        <div class="footer-links">
+
+            <a href="https://github.com" target="_blank" rel="noopener noreferrer">GitHub</a>
+
+            <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+
+            <a href="mailto:example@email.com">Email</a>
+
+        </div>
+
+        <p class="footer-copy">&copy; 2026 Akhil Palukuru. All rights reserved.</p>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
 </body>
+
 </html>
